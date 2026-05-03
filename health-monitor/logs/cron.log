@@ -1,0 +1,74 @@
+===== SYSTEM HEALTH =====
+./monitor.sh: line 38: servers/servers.txt: No such file or directory
+CPU Usage Trend:
+===== SYSTEM HEALTH =====
+---- localhost ----
+---- 172.31.47.95 ----
+localhost,CPU,3,80,PASS
+localhost,MEMORY,45,75,PASS
+localhost,DISK,25,90,PASS
+localhost,SERVICE-ssh,NA,NA,ALERT
+localhost,SERVICE-crond,NA,NA,PASS
+localhost,SERVICE-nginx,NA,NA,ALERT
+172.31.47.95,CPU,6,80,PASS
+172.31.47.95,MEMORY,40,75,PASS
+172.31.47.95,DISK,24,90,PASS
+172.31.47.95,SERVICE-ssh,NA,NA,ALERT
+172.31.47.95,SERVICE-crond,NA,NA,PASS
+172.31.47.95,SERVICE-nginx,NA,NA,ALERT
+email_alert.sh: line 5: sendmail: command not found
+CPU Usage Trend:
+  6% | ###
+  0% | #
+  3% | #
+===== SYSTEM HEALTH =====
+---- localhost ----
+---- 172.31.47.95 ----
+localhost,CPU,3,80,PASS
+localhost,MEMORY,47,75,PASS
+localhost,DISK,25,90,PASS
+localhost,SERVICE-ssh,NA,NA,ALERT
+localhost,SERVICE-crond,NA,NA,PASS
+localhost,SERVICE-nginx,NA,NA,ALERT
+172.31.47.95,CPU,6,80,PASS
+172.31.47.95,MEMORY,40,75,PASS
+172.31.47.95,DISK,24,90,PASS
+172.31.47.95,SERVICE-ssh,NA,NA,ALERT
+172.31.47.95,SERVICE-crond,NA,NA,PASS
+172.31.47.95,SERVICE-nginx,NA,NA,ALERT
+email_alert.sh: line 5: sendmail: command not found
+CPU Usage Trend:
+  6% | ###
+  0% | #
+  3% | #
+  6% | ###
+  3% | #
+  3% | #
+  3% | #
+  3% | #
+===== SYSTEM HEALTH =====
+---- localhost ----
+---- 172.31.47.95 ----
+localhost,CPU,8,80,PASS
+localhost,MEMORY,47,75,PASS
+localhost,DISK,25,90,PASS
+localhost,SERVICE-ssh,NA,NA,ALERT
+localhost,SERVICE-crond,NA,NA,PASS
+localhost,SERVICE-nginx,NA,NA,ALERT
+172.31.47.95,CPU,6,80,PASS
+172.31.47.95,MEMORY,41,75,PASS
+172.31.47.95,DISK,24,90,PASS
+172.31.47.95,SERVICE-ssh,NA,NA,ALERT
+172.31.47.95,SERVICE-crond,NA,NA,PASS
+172.31.47.95,SERVICE-nginx,NA,NA,ALERT
+email_alert.sh: line 5: sendmail: command not found
+CPU Usage Trend:
+  6% | ###
+  0% | #
+  3% | #
+  6% | ###
+  3% | #
+  3% | #
+  3% | #
+  3% | #
+  8% | ####

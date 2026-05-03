@@ -1,0 +1,28 @@
+<html><body>
+<h2>Server Health Report</h2>
+<table border='1'>
+<tr><th>Server</th><th>Component</th><th>Usage</th><th>Threshold</th><th>Status</th></tr>
+<tr style='color:green'><td>localhost</td><td>CPU</td><td>8</td><td>80</td><td>PASS</td></tr>
+<tr style='color:green'><td>localhost</td><td>MEMORY</td><td>47</td><td>75</td><td>PASS</td></tr>
+<tr style='color:green'><td>localhost</td><td>DISK</td><td>25</td><td>90</td><td>PASS</td></tr>
+<tr style='color:red'><td>localhost</td><td>SERVICE-ssh</td><td>NA</td><td>NA</td><td>ALERT</td></tr>
+<tr style='color:green'><td>localhost</td><td>SERVICE-crond</td><td>NA</td><td>NA</td><td>PASS</td></tr>
+<tr style='color:red'><td>localhost</td><td>SERVICE-nginx</td><td>NA</td><td>NA</td><td>ALERT</td></tr>
+<tr style='color:green'><td>172.31.47.95</td><td>CPU</td><td>6</td><td>80</td><td>PASS</td></tr>
+<tr style='color:green'><td>172.31.47.95</td><td>MEMORY</td><td>41</td><td>75</td><td>PASS</td></tr>
+<tr style='color:green'><td>172.31.47.95</td><td>DISK</td><td>24</td><td>90</td><td>PASS</td></tr>
+<tr style='color:red'><td>172.31.47.95</td><td>SERVICE-ssh</td><td>NA</td><td>NA</td><td>ALERT</td></tr>
+<tr style='color:green'><td>172.31.47.95</td><td>SERVICE-crond</td><td>NA</td><td>NA</td><td>PASS</td></tr>
+<tr style='color:red'><td>172.31.47.95</td><td>SERVICE-nginx</td><td>NA</td><td>NA</td><td>ALERT</td></tr>
+</table><h3>Logs</h3><pre>
+2026-05-03 16:20:02 DISK: 25% [PASS]
+2026-05-03 16:20:02 SERVICE: ssh [ALERT]
+2026-05-03 16:20:02 SERVICE: crond [PASS]
+2026-05-03 16:20:02 SERVICE: nginx [ALERT]
+2026-05-03 16:25:02 CPU: 8% [PASS]
+2026-05-03 16:25:02 MEMORY: 47% [PASS]
+2026-05-03 16:25:02 DISK: 25% [PASS]
+2026-05-03 16:25:02 SERVICE: ssh [ALERT]
+2026-05-03 16:25:02 SERVICE: crond [PASS]
+2026-05-03 16:25:02 SERVICE: nginx [ALERT]
+</pre></body></html>
